@@ -1,0 +1,80 @@
+{
+ "machine": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD, Python 3.12.8, OpenCV 5.1.0, numpy 2.4.6, Windows, CPU only",
+ "frame": "1280x720",
+ "ms_per_frame": {
+  "strobe": 57.1,
+  "silhouette": 17.7,
+  "hitstop": 0.0,
+  "zoom": 2.9,
+  "shake": 3.6,
+  "speed": 59.2,
+  "focus": 41.3,
+  "smear": 36.9,
+  "stretch": 1.7,
+  "flash": 14.1,
+  "flare": 107.9
+ },
+ "shake": {
+  "amp_px_at_1080": 18,
+  "decay": 0.78,
+  "measured_px": [
+   16.62,
+   14.58,
+   9.33,
+   7.46,
+   6.46,
+   5.46,
+   4.23,
+   2.38,
+   1.96,
+   1.76
+  ],
+  "bound_px": [
+   30.17,
+   23.53,
+   18.36,
+   14.32,
+   11.17,
+   8.71,
+   6.79,
+   5.3,
+   4.13,
+   3.22
+  ],
+  "first_over_last": 9.4
+ },
+ "strobe": {
+  "mean_brightness": [
+   81,
+   81,
+   189,
+   92,
+   190,
+   131,
+   191,
+   132,
+   185,
+   182,
+   188,
+   182
+  ],
+  "swing": 110,
+  "plain_frame": 155
+ },
+ "integrity": {
+  "frames": 72,
+  "outside_windows": 24,
+  "outside_changed": 0,
+  "inside_changed": 48
+ },
+ "pipeline_640x360": {
+  "seconds": 0.72,
+  "frames": 72,
+  "fps": 100.4
+ },
+ "pipeline_1280x720": {
+  "seconds": 2.41,
+  "frames": 72,
+  "fps": 29.8
+ }
+}

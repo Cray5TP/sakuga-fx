@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sakuga-fx"
+version = "0.1.0"
+description = "2D action-animation effects (impact frames, speed lines, smear, shake, flares) for video and frames, plus a CLI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy", "opencv-python-headless"]
+[project.optional-dependencies]
+dev = ["pytest"]
+[project.scripts]
+sakuga-fx = "sakuga_fx.cli:main"
+[tool.setuptools]
+packages = ["sakuga_fx"]
